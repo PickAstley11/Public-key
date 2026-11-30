@@ -1,3 +1,8 @@
 # Public-key
-This is my public key so anyone verify that I did something or that I am the only one who can read something. This is for everyone, if you want to send me a encrypted message on Discord: PickAstley11
-or wanna verify that I signed a file this is how you can do that
+This is my public key.  
+You can use it to:
+- Encrypt messages that only I will be able to read
+- Verify that a file was signed by me
+
+If you would like to send me a encrypted or non-encrypted message on Discord:
+PickAstley11
